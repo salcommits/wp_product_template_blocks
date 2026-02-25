@@ -1,0 +1,21 @@
+.signpost-content button.components-button.components-toolbar__control.has-icon {
+    background-color: #fff;
+    filter: invert(100%);
+    color: #000;
+
+    &:hover {
+        color: #ff0000;
+    }
+}
+
+button.components-button.components-toolbar__control.is-pressed.has-icon {
+    margin-top: 5px;
+}
+
+.signpost-wrap input.block-editor-url-input__input {
+    width: 100% !important;
+}
+
+.signpost_blk_btn_label {
+    margin-bottom: 0;
+}

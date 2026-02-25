@@ -1,0 +1,15 @@
+{
+	"apiVersion": 2,
+	"name": "carno-blocks/section",
+	"version": "1.0.6",
+	"title": "Section",
+	"category": "carno-blocks",
+	"icon": "align-wide",
+	"description": "Section element block with custom background image or color. Used to control other block alignments",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "carno-blocks",
+	"editorScript": "file:../../build/section.js",
+	"editorStyle": "file:../../build/section.css"
+}

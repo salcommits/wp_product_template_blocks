@@ -1,0 +1,40 @@
+{
+	"$schema": "https://json.schemastore.org/block.json",
+	"apiVersion": 2,
+	"name": "carno-blocks-block/button",
+	"title": "Carno Button",
+	"textdomain": "carno",
+	"icon": "block-default",
+	"category": "carno-blocks",
+	"version": "1.0.0",
+	"keywords": [ "carn", "carn Blocks", "Button" ],
+	"attributes": {
+		"buttonText": {
+			"type": "string"
+		},
+		"buttonURL": {
+			"type": "string"
+		},
+		"buttonClass": {
+			"type": "string",
+			"default": "btn-primary"
+		},
+		"buttonTitle": {
+			"type": "string",
+            "default": ""
+		},
+		"buttonTarget": {
+			"type": "boolean",
+            "default": false
+		},
+		"displayButton": {
+			"type": "string"
+		},
+        "buttonContainter": {
+			"type": "string"
+		}
+	},
+	"example": {},
+	"editorScript": "file:../../build/button.js",
+	"editorStyle": "file:../../build/button.css"
+}

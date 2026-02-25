@@ -1,0 +1,30 @@
+.wp-block-carno-blocks-block-carousel{
+  .swiper-container {
+    padding: 50px 0;
+  }
+  .swiper-slide.single-logo {
+    height: 130px;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .swiper-slide.single-logo img {
+    height: 100%;
+    object-fit: contain;
+    padding: 20px;
+  }
+  .swiper-button-prev:after,
+  .swiper-button-next:after {
+    font-size: 20px !important;
+  }
+  .swiper-button-prev,
+  .swiper-container-rtl .swiper-button-next {
+    left: 0 !important;
+    margin-top: -25px !important;
+  }
+  .swiper-button-next,
+  .swiper-container-rtl .swiper-button-prev {
+    right: 0 !important;
+    margin-top: -25px !important;
+  }
+}

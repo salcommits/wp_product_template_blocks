@@ -1,0 +1,15 @@
+{
+	"apiVersion": 2,
+	"name": "carno-blocks/iframe",
+	"version": "1.0.6",
+	"title": "Signpost",
+	"category": "carno-blocks",
+	"icon": "block-default",
+	"description": "A block to display iframes.",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "carno-blocks",
+	"editorScript": "file:../../build/iframe.js",
+	"editorStyle": "file:../../build/iframe.css"
+}

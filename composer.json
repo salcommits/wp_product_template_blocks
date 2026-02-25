@@ -1,0 +1,11 @@
+{
+    "name": "carno-cms/carno-blocks",
+    "type": "wordpress-plugin",
+    "authors": [
+        {
+            "name": "Liam Atkins",
+            "email": "liam@carnoglobal.com"
+        }
+    ],
+    "require": {}
+}

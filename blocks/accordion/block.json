@@ -1,0 +1,15 @@
+{
+	"apiVersion": 2,
+	"name": "carno-blocks/accordion",
+	"version": "1.0.6",
+	"title": "Accordion",
+	"category": "carno-blocks",
+	"icon": "editor-ul",
+	"description": "Add accordion block with a title and text.",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "carno-blocks",
+	"editorScript": "file:../../build/accordion.js",
+	"editorStyle": "file:../../build/accordion.css"
+}

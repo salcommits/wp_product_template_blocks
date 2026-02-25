@@ -1,0 +1,30 @@
+/**
+ * Accordion styles
+ * Loads on front end and back end
+ */
+
+ .block-accordion {
+	 margin-bottom: 1.2em;
+
+	.accordion-title {
+		background: #f2f2f2;
+		padding: 10px 15px;
+
+		p {
+			display: inline;
+		}
+	}
+
+	.accordion-text {
+		padding: 10px 15px;
+	}
+
+	.editor-rich-text .editor-rich-text__inline-toolbar {
+		display: block;
+		left: 40%;
+	}
+}
+
+.block-accordion + .block-accordion {
+	margin-top: -.6em;
+}

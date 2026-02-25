@@ -1,0 +1,15 @@
+{
+	"apiVersion": 2,
+	"name": "carno-blocks/intro",
+	"version": "1.0.6",
+	"title": "Intro",
+	"category": "carno-blocks",
+	"icon": "heading",
+	"description": "Custom intro format type",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "carno-blocks",
+	"editorScript": "file:../../build/intro.js",
+	"editorStyle": "file:../../build/intro.css"
+}

@@ -1,0 +1,15 @@
+{
+	"apiVersion": 2,
+	"name": "carno-blocks/carousel",
+	"version": "1.0.10",
+	"title": "Carousel",
+	"category": "carno-blocks",
+	"icon": "editor-ul",
+	"description": "Add logo carousel block",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "carno-blocks",
+	"editorScript": "file:../../build/carousel.js",
+	"editorStyle": "file:../../build/carousel.css"
+}

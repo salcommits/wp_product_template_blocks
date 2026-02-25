@@ -1,0 +1,15 @@
+{
+	"apiVersion": 2,
+	"name": "carno-blocks/signpost",
+	"version": "1.0.6",
+	"title": "Signpost",
+	"category": "carno-blocks",
+	"icon": "block-default",
+	"description": "Signpost block with custom background image and iframe.",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "carno-blocks",
+	"editorScript": "file:../../build/signpost.js",
+	"editorStyle": "file:../../build/signpost.css"
+}
